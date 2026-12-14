@@ -1,4 +1,22 @@
-# stack-aware-development
+<p align="center">
+  <img src="docs/readme/mark.png" alt="" width="84">
+</p>
+
+<h1 align="center">Stack-Aware Development</h1>
+
+<p align="center">An Agent Skill that reads a repository’s stack and conventions before making changes.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/format-Agent_Skill-7857df" alt="format Agent Skill">
+  <img src="https://img.shields.io/badge/focus-repo_conventions-4e74d6" alt="focus repo conventions">
+  <img src="https://img.shields.io/badge/license-MIT-4e74d6" alt="license MIT">
+</p>
+
+<p align="center"><strong><a href="#installation">Install the skill</a> &nbsp;·&nbsp; <a href="SKILL.md">Read SKILL.md</a></strong></p>
+
+<p align="center">
+  <img src="docs/readme/overview.png" alt="Stack-Aware Development detects the stack and local conventions before implementing the smallest fitting change" width="840">
+</p>
 
 An [Agent Skill](https://agentskills.io) that makes coding agents inspect a repository's real technology stack and conventions before changing code. The agent then makes the smallest change that fits what's already there.
 
